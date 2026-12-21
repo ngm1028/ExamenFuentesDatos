@@ -24,3 +24,20 @@ Pacientes <- fromJSON("INPUT/DATA/pacientes.json", simplifyVector = FALSE) %>%
 
 
 Pacientes
+```
+```{r tipo}
+Pacientes %>%
+  gather_object() %>%
+  json_types() %>%
+  count(name, type)
+```
+Hay 40 pacientes. La variable ingreso contiene información anidada e incluye las variables servicio y días_estancia. 
+
+2.2. Analíticas.
+```{r csv} 
+library(readr)
+Analiticas <- read_delim("INPUT/DATA/analiticas.csv", delim = ";")
+
+str(Analiticas)
+Analiticas
+```
