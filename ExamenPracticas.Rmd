@@ -1,0 +1,26 @@
+---
+title: "ExamenPracticas"
+author: "Nieves García Morquillas"
+date: "2026-12-21"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r importacion}
+library(tidyverse)
+library(jsonlite)
+library(tidyjson)
+```
+
+Pregunta 2 - Importación de datos
+2.1. Pacientes. 
+```{r json}
+Pacientes <- fromJSON("INPUT/DATA/pacientes.json", simplifyVector = FALSE) %>%
+  spread_all()
+
+
+
+Pacientes
