@@ -9,6 +9,10 @@ output: html_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+
+
+
+
 ```{r importacion}
 library(tidyverse)
 library(jsonlite)
@@ -66,7 +70,9 @@ El resultado de unir las tablas mediante el left join es de 77 columnas y el de 
 Pregunta 4 - Visualización. 
 
 
-LongTabla <- PacientesAnaliticas %>% pivot_longer(cols = c(colesterol, glucosa, as.numeric(hemoglobina), names_to = "Variable", values_to = "Valores")
+LongTabla <- PacientesAnaliticas %>% 
+pivot_longer(cols = c(colesterol, glucosa, as.numeric(hemoglobina), 
+names_to = "Variable", values_to = "Valores")
 
 
 
