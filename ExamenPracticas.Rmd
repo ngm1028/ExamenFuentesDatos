@@ -69,9 +69,9 @@ El resultado de unir las tablas mediante el left join es de 77 columnas y el de 
 Pregunta 4 - Visualización. 
 
 ```{r gráfico}
-LongTabla <- PacientesAnaliticas %>% 
-pivot_longer(cols = c(colesterol, glucosa, hemoglobina, 
-names_to = "Variable", values_to = "Valores"))
+#LongTabla <- PacientesAnaliticas %>% 
+#pivot_longer(cols = c(colesterol, glucosa, hemoglobina, 
+#names_to = "Variable", values_to = "Valores"))
 ```
 
 
