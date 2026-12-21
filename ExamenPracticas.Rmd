@@ -68,14 +68,19 @@ El resultado de unir las tablas mediante el left join es de 77 columnas y el de 
 
 Pregunta 4 - Visualización. 
 
-
+```{r gráfico}
 LongTabla <- PacientesAnaliticas %>% 
-pivot_longer(cols = c(colesterol, glucosa, as.numeric(hemoglobina), 
-names_to = "Variable", values_to = "Valores")
+pivot_longer(cols = c(colesterol, glucosa, hemoglobina, 
+names_to = "Valor de la analítica", values_to = "Valores"))
+```
 
-
-
-ggplot(data = PacientesAnaliticas, aes(x = sexo, y = ingreso.servicio)) +
+```{r grafico}
+ggplot(data = PacientesAnaliticas, aes(x = sexo, y = glucosa)) +
   geom_boxplot(fill = "red") +
-  facet_wrap(vars(LongTabla))
-
+  facet_wrap(vars(ingreso.servicio)) +
+  labs(
+    x = "Sexo",
+    y = "Valor de la analítica",
+    colour = "Servicio de ingreso",
+)
+```
