@@ -63,5 +63,14 @@ El resultado de unir las tablas mediante el left join es de 77 columnas y el de 
 - Porque se repiten los pacientes de ambas tablas, por lo que hay menos pacientes que filas en la unión.
 - Por que no hay coincidencias en ninguna de las tablas, y se eliminan en la unión.
 
+Pregunta 4 - Visualización. 
 
+
+LongTabla <- PacientesAnaliticas %>% pivot_longer(cols = c(colesterol, glucosa, as.numeric(hemoglobina), names_to = "Variable", values_to = "Valores")
+
+
+
+ggplot(data = PacientesAnaliticas, aes(x = sexo, y = ingreso.servicio)) +
+  geom_boxplot(fill = "red") +
+  facet_wrap(vars(LongTabla))
 
