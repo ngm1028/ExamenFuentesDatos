@@ -9,8 +9,7 @@ output: html_document
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
-
-
+Enlace al repositorio de GitHub: https://github.com/ngm1028/ExamenFuentesDatos.git
 
 
 ```{r importacion}
