@@ -71,13 +71,14 @@ Pregunta 4 - Visualización.
 ```{r gráfico}
 LongTabla <- PacientesAnaliticas %>% 
 pivot_longer(cols = c(colesterol, glucosa, hemoglobina, 
-names_to = "Valor de la analítica", values_to = "Valores"))
+names_to = "Variable", values_to = "Valores"))
 ```
 
+
 ```{r grafico}
-ggplot(data = PacientesAnaliticas, aes(x = sexo, y = glucosa)) +
-  geom_boxplot(fill = "red") +
-  facet_wrap(vars(ingreso.servicio)) +
+ggplot(data = PacientesAnaliticas, aes(x = sexo, y = "Valores")) +
+  geom_boxplot(fill = "blue") +
+  facet_grid(vars(ingreso.servicio)) +
   labs(
     x = "Sexo",
     y = "Valor de la analítica",
