@@ -58,7 +58,10 @@ Tabla
 
 El resultado de unir las tablas mediante el left join es de 77 columnas y el de unir con inner join es de 74 columnas. 
 
-
+3.2. 
+- Los resultados tienen diferente número de filas ya que el left join lo que hace es que muestra todas las observaciones de la tabla de la izquierda, en este caso es la de Pacientes y los resultados coincidentes con los de la tabla de la derecha. Por el contrario, el inner join muestra todas las filas que tienen su correspondiente en ambas tablas. 
+- Porque se repiten los pacientes de ambas tablas, por lo que hay menos pacientes que filas en la unión.
+- Por que no hay coincidencias en ninguna de las tablas, y se eliminan en la unión.
 
 
 
