@@ -41,3 +41,24 @@ Analiticas <- read_delim("INPUT/DATA/analiticas.csv", delim = ";")
 str(Analiticas)
 Analiticas
 ```
+
+Pregunta 3 - Unión de tablas
+3.1. 
+```{r left}
+PacientesAnaliticas <- Pacientes %>%
+  left_join(Analiticas, by = c("id_paciente" = "paciente_id"))
+
+PacientesAnaliticas
+```
+```{r inner}
+Tabla <- Pacientes %>%
+  inner_join(Analiticas, by = c("id_paciente" = "paciente_id"))
+Tabla
+```
+
+El resultado de unir las tablas mediante el left join es de 77 columnas y el de unir con inner join es de 74 columnas. 
+
+
+
+
+
